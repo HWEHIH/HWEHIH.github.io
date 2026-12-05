@@ -48,6 +48,7 @@ Data-driven bearing health assessment under class imbalance, limited labels, and
 - **Sai Li**, Xiao Wang, Guanghan Bai, Junyong Tao. "Physics-Informed Hybrid Temporal Network for Motor Health Estimation in Multi-copter Unmanned Aerial Vehicles." *2026 Global Reliability and Prognostics and Health Management (PHM-Ji'nan)*, 2026. **Best Paper Award.**
 
 **Journal Articles**
+- **Sai Li**, Xinxin Zhou, Guanghan Bai, Xiao Wang, Junyong Tao. "Reliability Enhancement of Unmanned Swarms via Physics-Guided Multi-Agent Reinforcement Learning." *Reliability Engineering & System Safety*. **Accepted (2026).**
 
 - **Sai Li**, Yanfeng Peng, Yiping Shen, et al. "Rolling Bearing Fault Diagnosis Under Data Imbalance and Variable Speed Based on Adaptive Clustering Weighted Oversampling." *Reliability Engineering & System Safety*, 2024.
 - **Sai Li**, Yanfeng Peng, Guangfu Bin, et al. "Research on Bearing Fault Diagnosis Method Based on CJBM with Semi-Supervised and Imbalanced Data." *Nonlinear Dynamics*, 2024.
