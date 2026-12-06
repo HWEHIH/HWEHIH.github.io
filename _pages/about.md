@@ -58,6 +58,7 @@ Data-driven bearing health assessment under class imbalance, limited labels, and
 
 ## Honors
 
+- **Outstanding Master's Thesis, Hunan Province (2026).**
 - **Outstanding Master's Thesis, Hunan University of Science and Technology (University-Level, 2024).** [Official notice, Attachment 2](https://graduate.hnust.edu.cn/xwgz/lwcjypy/a290147a882c4297a939a7c5fa6e9483.htm).
 
 ## Contact {#contact}
